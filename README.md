@@ -1,3 +1,5 @@
+
+
 # lottery
 
 根据最近若干次开奖结果出现次数最多的球来预测下次的开奖结果
@@ -21,7 +23,7 @@
 {
   "web_hook_url": "https://open.feishu.cn/open-apis/bot/v2/hook/xxxxxx",
   "predict_nums": 30, // 结果预测基于最近 30 次的开奖结果
-  "day_of_week": [2, 4, 0], // 每周二，四，日发送通知
+  "days_of_week": [2, 4, 0], // 每周二，四，日发送通知
   "time": "18:00" // 发送通知的时间为18:00
 }
 ```
